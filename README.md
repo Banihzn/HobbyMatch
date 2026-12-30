@@ -95,8 +95,8 @@ User selections ──► Preference vectors + demographic features
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/Banihzn/Hobilere_gore_eslestirme_sitesi.git
-cd Hobilere_gore_eslestirme_sitesi
+git clone https://github.com/Banihzn/HobbyMatch.git
+cd HobbyMatch
 
 pip install -r requirements.txt
 
